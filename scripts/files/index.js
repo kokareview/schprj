@@ -6,9 +6,9 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="center">
       <h1>SP от kokareview</h1>
       <p>Мои личные проекты</p>
-      <button id="socials">Соцсети</button><br />
-      <button id="projects">Проекты</button><br />
-      <button id="repository">Репозиторий проекта</button><br />
+      <button id="socials">Соцсети</button>
+      <button id="projects" style="margin-top: 10px;">Проекты</button>
+      <button id="repository" style="margin-top: 10px;">Репозиторий проекта</button>
       <p>© 2026 LetMeow LLC</p>
     </div>
   `
